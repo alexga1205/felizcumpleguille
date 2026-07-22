@@ -922,49 +922,6 @@ button:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .impact-smile-right{left:78%;top:79%}
 
 
-/* COPIA DE PRUEBA V13: panel de simulación. No existe en la versión maestra. */
-#qaDatePanel{
-  position:fixed;
-  right:8px;
-  bottom:8px;
-  z-index:99999;
-  width:min(220px,calc(100vw - 16px));
-  padding:10px;
-  background:rgba(0,0,0,.92);
-  border:2px solid #b96cff;
-  box-shadow:0 0 14px rgba(185,108,255,.55);
-  font-family:monospace;
-  color:#fff;
-}
-#qaDatePanel .qa-title{
-  color:#b96cff;
-  text-align:center;
-  margin-bottom:7px;
-  font-weight:700;
-}
-#qaDatePanel button{
-  width:100%;
-  margin:3px 0;
-  padding:6px 5px;
-  border:1px solid #fff;
-  background:#171717;
-  color:#fff;
-  font:inherit;
-  cursor:pointer;
-}
-#qaDatePanel button:active{transform:translateY(1px)}
-#qaStatus{
-  min-height:46px;
-  margin-top:6px;
-  padding-top:6px;
-  border-top:1px dashed #777;
-  text-align:center;
-  color:#65ff88;
-  font-size:11px;
-}
-
-
-
 /* ACTO 3 · FOODIE — reproducción fiel de los diseños suministrados */
 .act3-foodie{
   background:#000;
@@ -1551,7 +1508,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:4px}
 </section>
 
 <div class="crt-vignette"></div><div class="crt-scanlines"></div>
-<div class="engine-build-badge">ENGINE 7.7 QA · PRUEBA DINO 6 OBSTÁCULOS</div>
+<div class="engine-build-badge">ENGINE 8.0 FINAL</div>
 
 
 
@@ -2740,17 +2697,6 @@ button:focus-visible{outline:3px solid #fff;outline-offset:4px}
 
 
 </script>
-
-<div id="qaDatePanel" aria-label="Panel de prueba de fecha">
-  <div class="qa-title">MODO PRUEBA</div>
-  <button type="button" data-qa-date="2026-07-22">ABRIR COMO 22 JUL</button>
-  <button type="button" data-qa-date="2026-07-23">ABRIR COMO 23 JUL</button>
-  <button type="button" data-qa-progress="foodie">MARCAR FOODIE SUPERADO</button>
-  <button type="button" data-qa-progress="cerendexne">MARCAR CERENDEXNE SUPERADO</button>
-  <button type="button" data-qa-act4-final="1">PROBAR FINAL CERENDEXNE</button>
-  <button type="button" data-qa-reset="1">REINICIAR PRUEBA</button>
-  <div id="qaStatus">FECHA REAL</div>
-</div>
 
 </body>
 </html>
